@@ -12,7 +12,7 @@ export interface TickResult {
   leveledUp: boolean;
 }
 
-const SPEED_SCALING_FACTOR = 10;
+const SPEED_SCALING_FACTOR = 20;
 
 export function gameTick(state: GameState, config: GameConfig, now: number): TickResult {
   const result: TickResult = {
