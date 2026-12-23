@@ -141,7 +141,7 @@ repos:
         description: Forbid files which have a UTF-8 Unicode replacement character
 
   - repo: https://github.com/biomejs/pre-commit
-    rev: 3ca35879979221bf1f403d65f2243655a4da388f # frozen: v2.6.10
+    rev: c5af139375d63013448d618854b2e095fedd2ed2 # frozen: v2.6.11
     hooks:
       - id: biome-check
         name: run biome-check
@@ -164,7 +164,7 @@ repos:
         alias: ec
 
   - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: 3b1ad41f0c7d1b834e92c3b95aa41f399b1f7f06 # frozen: v10.16.0
+    rev: 918ba831e73a40eaa71797a31018d05e1a04a772 # frozen: v10.17.0
     hooks:
       - id: eslint
         name: run eslint
