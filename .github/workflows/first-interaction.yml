@@ -23,6 +23,24 @@ jobs:
         with:
           repo_token: '${{ secrets.GITHUB_TOKEN }}'
           issue_message: |
-            Thanks for opening this issue! We appreciate your contribution.
+            ## Welcome to Metropolis Retro! 🕹️♟️
+
+            Thanks for opening your first issue — we're thrilled to have you here! 🙌
+
+            ### What happens next?
+            - 👀 A maintainer will review your issue and follow up soon.
+            - 💬 Chat, ask questions, or play games with us on [Discord](https://discord.gg/hKUH56YHXp)!
+            - 📖 Check out our [README](https://github.com/metropolis-retro/metropolis-retro.github.io#readme) to contribute.
+
+            Thanks for helping make **Metropolis Retro** even better! 🚀
           pr_message: |
-            Thanks for your first pull request! We appreciate your contribution.
+            ## Welcome to Metropolis Retro! 🎉🕹️
+
+            Thanks for opening your first pull request — every move counts! ♟️🙌
+
+            ### What happens next?
+            - ✅ Automated checks will run on your PR.
+            - 👀 A maintainer will review your changes and share feedback soon.
+            - 💬 Hang out, get help, or share ideas on [Discord](https://discord.gg/hKUH56YHXp)!
+
+            Happy coding and thanks for contributing to **Metropolis Retro**! 🚀
